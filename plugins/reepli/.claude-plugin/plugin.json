@@ -1,15 +1,12 @@
 {
   "name": "reepli",
-  "version": "0.2.2",
+  "version": "0.2.1",
   "description": "Look up customers, conversations and bookings, reply to customers on WhatsApp with your confirmation, and update what your Reepli assistant knows. Includes a daily review of what needs you today.",
   "author": {
     "name": "Reepli",
     "url": "https://reepli.ai"
   },
   "homepage": "https://reepli.ai",
-  "repository": "https://github.com/reepli-ai/plugins",
-  "documentationUrl": "https://help.reepli.ai/plugins/claude",
-  "supportUrl": "https://help.reepli.ai/",
   "license": "MIT",
   "keywords": [
     "whatsapp",
@@ -18,6 +15,5 @@
     "messaging",
     "bookings"
   ],
-  "privacyPolicyUrl": "https://www.reepli.ai/legal/privacy/",
-  "termsOfServiceUrl": "https://www.reepli.ai/legal/cgu/"
+  "privacyPolicyUrl": "https://www.reepli.ai/legal/privacy/"
 }
