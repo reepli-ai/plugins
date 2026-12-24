@@ -1,7 +1,7 @@
 {
   "name": "reepli",
-  "version": "0.1.1",
-  "description": "Work with your Reepli WhatsApp assistant from Claude: look up customers, conversations and bookings, and reply to customers or send approved WhatsApp templates with your confirmation.",
+  "version": "0.2.0",
+  "description": "Look up customers, conversations and bookings, reply to customers on WhatsApp with your confirmation, and update what your Reepli assistant knows. Includes a daily review of what needs you today.",
   "author": {
     "name": "Reepli",
     "url": "https://reepli.ai"

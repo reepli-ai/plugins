@@ -4,7 +4,7 @@ Plugins that connect AI assistants to [Reepli](https://reepli.ai), the AI WhatsA
 
 | Plugin | For | What it does |
 | --- | --- | --- |
-| [`reepli`](plugins/reepli) | Claude (claude.ai, desktop, Cowork, Claude Code) | The Reepli connector plus two skills: replying to customers on WhatsApp safely, and updating what your assistant knows. |
+| [`reepli`](plugins/reepli) | Claude (claude.ai, desktop, Cowork, Claude Code) | The Reepli connector plus three skills: a daily review of what needs you, replying to customers on WhatsApp safely, and updating what your assistant knows. |
 
 A ChatGPT version will live in this repository too, sharing the same skills.
 

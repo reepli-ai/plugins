@@ -11,7 +11,7 @@
     {
       "name": "reepli",
       "source": "./plugins/reepli",
-      "description": "Look up customers, conversations and bookings, reply to customers on WhatsApp with your confirmation, and update what your Reepli assistant knows."
+      "description": "Look up customers, conversations and bookings, reply to customers on WhatsApp with your confirmation, and update what your Reepli assistant knows. Includes a daily review of what needs you today."
     }
   ]
 }

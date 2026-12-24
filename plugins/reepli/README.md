@@ -16,6 +16,7 @@ In Claude (web, desktop, Cowork): add the Reepli plugin from the plugin director
 ## What's inside
 
 - **Connector** (`.mcp.json`): the Reepli MCP server at `https://api.reepli.ai/mcp`. Sign in with your Reepli account (OAuth) the first time you use it.
+- **Skill** `reepli-daily-review`: the answer to "quoi de neuf ?" — alerts, customers waiting for a person, today's bookings and new leads, ranked by urgency, with replies drafted for you to approve one by one.
 - **Skill** `reepli-messaging`: how to look things up, follow alerts, and reply to a customer — text, approved WhatsApp template, action link or file — safely: the window check, the customer's language, an explicit confirmation before every send, and handing the conversation back to the assistant afterwards.
 - **Skill** `reepli-assistant-config`: how to change what the assistant knows — FAQ, instructions, services, opening hours, closures, action links — in the business's main language and within the dashboard's limits.
 

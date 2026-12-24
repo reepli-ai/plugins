@@ -19,7 +19,7 @@ If the `send_*` tools are not in your tool list, the operator has switched sendi
 
 ## Start with what is waiting
 
-When the operator asks "quoi de neuf ?", "qu'est-ce qui m'attend ?", or opens a session without a precise question, call `list_alerts` first:
+For an open-ended "quoi de neuf ?" or "fais-moi le point", follow the `reepli-daily-review` skill. For a narrower question about alerts, call `list_alerts`:
 
 - `needs_action: true` alerts come first — above all `conversation_escalated`: a customer asked to talk to a person and the assistant handed over. Name the customer (via `conversation_id` → `get_conversation`) and offer to prepare a reply.
 - `conversations_with_human` lists the conversations where the assistant is silent; `customer_waiting: true` means the customer wrote last and nobody has answered yet. Those are the urgent ones.
