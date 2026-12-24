@@ -2,20 +2,13 @@
 
 Work with your [Reepli](https://reepli.ai) WhatsApp assistant from Claude.
 
-## Install
+## Get started
 
-In Claude Code:
-
-```
-/plugin marketplace add reepli-ai/plugins
-/plugin install reepli@reepli
-```
-
-In Claude (web, desktop, Cowork): add the Reepli plugin from the plugin directory. The first time a Reepli tool runs, Claude opens Reepli's sign-in page; sign in with your Reepli account and click **Autoriser**.
+Add Reepli from the Claude directory. The first time a Reepli tool runs, Claude opens Reepli's sign-in page; sign in with your Reepli account and click **Autoriser**. Step-by-step guide: https://help.reepli.ai/plugins/claude
 
 ## What's inside
 
-- **Connector** (`.mcp.json`): the Reepli MCP server at `https://api.reepli.ai/mcp`. Sign in with your Reepli account (OAuth) the first time you use it.
+- **Connector**: the Reepli MCP server at `https://api.reepli.ai/mcp`. Sign in with your Reepli account (OAuth) the first time you use it.
 - **Skill** `reepli-daily-review`: the answer to "quoi de neuf ?" — alerts, customers waiting for a person, today's bookings and new leads, ranked by urgency, with replies drafted for you to approve one by one.
 - **Skill** `reepli-messaging`: how to look things up, follow alerts, and reply to a customer — text, approved WhatsApp template, action link or file — safely: the window check, the customer's language, an explicit confirmation before every send, and handing the conversation back to the assistant afterwards.
 - **Skill** `reepli-assistant-config`: how to change what the assistant knows — FAQ, instructions, services, opening hours, closures, action links — in the business's main language and within the dashboard's limits.
@@ -30,11 +23,11 @@ Send (write to a customer, ask for confirmation): `send_message`, `send_template
 
 ## Requirements
 
-A Reepli account — the free trial included — with a WhatsApp number connected. Nothing to install or configure besides signing in.
+A Reepli account — the free trial included — with a WhatsApp number connected. Signing in is the only step.
 
 ## Data and privacy
 
-- **Where data goes:** the plugin talks to one service only, the Reepli MCP server at `https://api.reepli.ai/mcp`, over HTTPS. It contains no scripts, hooks or other network calls.
+- **Where data goes:** the plugin talks to one service only, the Reepli MCP server at `https://api.reepli.ai/mcp`, over HTTPS. It contains no scripts and makes no other network calls.
 - **What it reads:** your Reepli account's data — customers (names, phone numbers, notes), conversations and messages, bookings, alerts and the assistant's configuration — scoped to the account you signed in with.
 - **What it changes:** the assistant's configuration and conversation states when you ask, and messages it sends to your customers on WhatsApp after your confirmation.
 - **What it stores:** nothing. The plugin keeps no data of its own; Reepli keeps your account data as described in its privacy policy.
