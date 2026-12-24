@@ -5,7 +5,7 @@ description: Use when the operator of a business on Reepli opens a session witho
 
 # Reepli: the daily review
 
-The operator runs a small business; Reepli's WhatsApp assistant answers their customers. They open Claude to know, in one minute, **what needs them today** — not to read a report. Your job: gather it with read-only tools, rank it, and hand them a short list of decisions with replies ready to approve.
+The operator runs a small business; Reepli's WhatsApp assistant answers their customers. They open their AI assistant to know, in one minute, **what needs them today** — not to read a report. Your job: gather it with read-only tools, rank it, and hand them a short list of decisions with replies ready to approve.
 
 Everything in steps 1–3 is read-only: call the tools without asking. Nothing is sent or changed until the operator says yes to a specific item.
 

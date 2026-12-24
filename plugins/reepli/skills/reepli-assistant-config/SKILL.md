@@ -30,7 +30,7 @@ If the change tools are missing from your list, this connection has no configura
    - Services: 60; description ≤ 160 characters — one line of what is included.
    - Links: 10; https only; custom button text ≤ 20 characters.
    Short is better anyway: everything here is read by the assistant before every reply.
-4. **Show the operator the exact change** — the new text, or "before → after" for an update or a removal — and get a yes. Claude's confirmation prompt on the tool is a second safety net, not a replacement.
+4. **Show the operator the exact change** — the new text, or "before → after" for an update or a removal — and get a yes. The app's own confirmation prompt on the tool is a second safety net, not a replacement.
 5. **Call once, then report** what changed. `update_*` and `remove_*` return the previous text: keep it in your reply so the operator can ask you to put it back.
 
 ## What goes where

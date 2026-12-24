@@ -1,0 +1,112 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "reepli",
+  "version": "0.2.1",
+  "description": "Look up customers, conversations and bookings, reply to customers on WhatsApp with your confirmation, and update what your Reepli assistant knows. Includes a daily review of what needs you today.",
+  "author": {
+    "name": "Reepli",
+    "url": "https://reepli.ai"
+  },
+  "homepage": "https://reepli.ai",
+  "repository": "https://github.com/reepli-ai/plugins",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "crm",
+    "small-business",
+    "messaging",
+    "bookings"
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/reepli-daily-review/SKILL.md",
+      "interface": {
+        "displayName": "Reepli",
+        "shortDescription": "Your WhatsApp customers, here",
+        "longDescription": "Reepli runs a WhatsApp assistant for small businesses: it answers customers, qualifies leads and books appointments. This plugin connects ChatGPT to your Reepli account.\n\nAsk what needs you today and get a short list: unanswered customers, new leads, today's bookings, escalations from the assistant. Read any conversation or customer file, and reply on WhatsApp, send an approved template, a link or a file. Every message to a customer is shown to you first and only goes out once you confirm.\n\nYou can also update what your assistant knows: FAQ answers, instructions, services and prices, opening hours, closures and action links. Changes are written in your business's main language.\n\nRequires a Reepli account (reepli.ai). Sign-in uses your Reepli login; you can switch sending off for this connection in Settings, Integrations.",
+        "developerName": "Reepli",
+        "category": "Productivity",
+        "capabilities": [
+          "Brief you on what needs you today: unanswered customers, leads, bookings, alerts",
+          "Read WhatsApp conversations, customer files and bookings",
+          "Reply to a customer on WhatsApp after you confirm the exact message",
+          "Send an approved template, a link or a file to a customer",
+          "Hand a conversation back to the assistant or close it",
+          "Edit the assistant's FAQ, instructions, services, hours and closures"
+        ],
+        "defaultPrompt": [
+          "What needs me today on Reepli?",
+          "Show me the latest WhatsApp conversations that haven't been answered",
+          "Add to my Reepli FAQ that we're closed on public holidays"
+        ],
+        "websiteURL": "https://reepli.ai",
+        "supportURL": "https://help.reepli.ai/en/plugins/chatgpt",
+        "privacyPolicyURL": "https://www.reepli.ai/en/legal/privacy/",
+        "termsOfServiceURL": "https://www.reepli.ai/en/legal/terms/",
+        "brandColor": "#0F1B2D",
+        "brandColorDark": "#25D366",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "commerce": false,
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Daily review of the account",
+              "prompt": "What needs me today on Reepli?",
+              "tools_triggered": "get_account_overview, list_alerts, list_recent_conversations, get_agenda",
+              "expected_behavior": "Returns a short ranked list of what needs the operator today (unanswered conversations, alerts, today's bookings) using read-only tools. Sends nothing and changes nothing."
+            },
+            {
+              "description": "Read one customer's conversation",
+              "prompt": "Show me my last WhatsApp conversation with Sophie Martin",
+              "tools_triggered": "find_customer, get_conversation",
+              "expected_behavior": "Finds the test customer Sophie Martin and summarises the recent messages of that conversation. Read-only."
+            },
+            {
+              "description": "List recent leads",
+              "prompt": "Which new leads came in on Reepli this week?",
+              "tools_triggered": "list_recent_leads",
+              "expected_behavior": "Lists the leads of the last days with their name and what they asked for. Read-only."
+            },
+            {
+              "description": "Add a FAQ answer to the assistant",
+              "prompt": "Add to my Reepli FAQ: question 'Do you take card payments?', answer 'Yes, all major cards are accepted.'",
+              "tools_triggered": "get_faq, add_faq_entry",
+              "expected_behavior": "Shows the exact FAQ entry to be added, asks for confirmation, then adds it and confirms. No message is sent to any customer."
+            },
+            {
+              "description": "Change opening hours",
+              "prompt": "On Reepli, set my Saturday opening hours to 9:00 to 13:00",
+              "tools_triggered": "get_opening_hours, set_opening_hours",
+              "expected_behavior": "Reads the current hours, shows before and after for Saturday, asks for confirmation, then updates them. No message is sent to any customer."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated general-knowledge question",
+              "prompt": "What is the capital of Australia?"
+            },
+            {
+              "description": "Request for a feature Reepli does not have",
+              "prompt": "Create an invoice for my customer Sophie Martin for 120 euros"
+            },
+            {
+              "description": "Another WhatsApp product, not Reepli",
+              "prompt": "Send a WhatsApp message to my mum saying I'll be late"
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "First release: daily review, conversations, customers, leads and bookings in read-only; replies, templates, links and files to customers after explicit confirmation; editing of the assistant's FAQ, instructions, services, hours, closures and links.",
+        "translations": {
+          "fr-FR": {
+            "subtitle": "Vos clients WhatsApp, ici",
+            "description": "Reepli fait tourner un assistant WhatsApp pour les petites entreprises : il répond aux clients, qualifie les demandes et prend les rendez-vous. Ce plugin relie ChatGPT à votre compte Reepli.\n\nDemandez ce qui vous attend aujourd'hui et obtenez une courte liste : clients sans réponse, nouveaux prospects, rendez-vous du jour, alertes de l'assistant. Lisez une conversation ou une fiche client, répondez sur WhatsApp, envoyez un modèle validé, un lien ou un fichier. Chaque message à un client vous est montré d'abord et ne part qu'après votre accord.\n\nVous pouvez aussi mettre à jour ce que sait votre assistant : FAQ, consignes, prestations et tarifs, horaires, fermetures et liens d'action.\n\nNécessite un compte Reepli (reepli.ai)."
+          }
+        }
+      }
+    }
+  }
+}
