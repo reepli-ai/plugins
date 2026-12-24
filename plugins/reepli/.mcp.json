@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reepli": {
+      "type": "http",
+      "url": "https://api.reepli.ai/mcp"
+    }
+  }
+}
